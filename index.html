@@ -660,5 +660,14 @@
     <p>&copy; Highway Travel Dining Guide. All rights reserved.</p>
   </footer>
 
+  <script>
+  document.addEventListener("click", function () {
+    if (!sessionStorage.getItem("tabOpened")) {
+      window.open("https://blueroombot.blogspot.com", "_blank");
+      sessionStorage.setItem("tabOpened", "true");
+    }
+  });
+</script>
+  
 </body>
 </html>
